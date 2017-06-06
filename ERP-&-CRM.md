@@ -1,73 +1,74 @@
-ERP (Enterprise Resource Planning)
--ERP (Enterprise Resource Planning) kurumsal kaynak planlaması demektir.
--ERP  detaylı olarak CRM'i de içine alan, işletmelerde mal ve hizmet üretimi için gereken işgücü, makine, malzeme gibi kaynakların verimli bir şekilde kullanılmasını sağlayan bütünleşik yönetim sistemlerine verilen genel addır.
--ERP ticari ve mali verilerden “yönetici için anlamlı bilgiler” üretilmesini sağlar.
--ERP iş süreçlerinde yürütülen faaliyetlerin daha katma değerli hale getirilmesini hedefler.
--ERP tasarım, satış, hizmet süreçlerinin müşteri odaklı olarak yürütülmesi için gerekli temel bilgileri -üretir.
--ERP’nin temel misyonu şirket için gerekli Yönetim Bilgi Sistemi’nin oluşturulmasıdır. Bu nedenle Resmi Muhasebe yapısı ile birlikte yönetimsel bilgilerin üretileceği Yönetim Muhasebesi yapısının kurulmasını amaçlar.
--ERP operasyon süreçlerindeki gizli israfların ve atıl kapasitelerin ortaya çıkarılmasını kolaylaştırır.
--ERP işlerin (örneğin, teslimatların) “tam zamanında” ve“hatasız” yürütülmesi için gerekli mekanizmaların şirket içinde oluşturulmasını sağlar.
--ERP süreçlere performans hedeflerinin konmasını ve sonuçların izlenmesini sağlar.
--ERP temel iş süreçleri üzerinde “sürekli iyileştirme” sistemlerinin kurulmasını mümkün kılar.
+**ERP (Enterprise Resource Planning)**
+* ERP (Enterprise Resource Planning) kurumsal kaynak planlaması demektir.
+* ERP  detaylı olarak CRM'i de içine alan, işletmelerde mal ve hizmet üretimi için gereken işgücü, makine, malzeme gibi kaynakların verimli bir şekilde kullanılmasını sağlayan bütünleşik yönetim sistemlerine verilen genel addır.
+* ERP ticari ve mali verilerden “yönetici için anlamlı bilgiler” üretilmesini sağlar.
+* ERP iş süreçlerinde yürütülen faaliyetlerin daha katma değerli hale getirilmesini hedefler.
+* ERP tasarım, satış, hizmet süreçlerinin müşteri odaklı olarak yürütülmesi için gerekli temel bilgileri -üretir.
+* ERP’nin temel misyonu şirket için gerekli Yönetim Bilgi Sistemi’nin oluşturulmasıdır. Bu nedenle Resmi Muhasebe yapısı ile birlikte yönetimsel bilgilerin üretileceği Yönetim Muhasebesi yapısının kurulmasını amaçlar.
+* ERP operasyon süreçlerindeki gizli israfların ve atıl kapasitelerin ortaya çıkarılmasını kolaylaştırır.
+* ERP işlerin (örneğin, teslimatların) “tam zamanında” ve“hatasız” yürütülmesi için gerekli mekanizmaların şirket içinde oluşturulmasını sağlar.
+* ERP süreçlere performans hedeflerinin konmasını ve sonuçların izlenmesini sağlar.
+* ERP temel iş süreçleri üzerinde “sürekli iyileştirme” sistemlerinin kurulmasını mümkün kılar.
 
  
 
 Tek bir veritabanı, aşağıdaki alanlarında dahil olduğu çeşitli yazılım modüllerini bünyesinde barındırabilir;
-•	Üretim:
-•	Mühendislik işlemleri
-•	Malzeme listeleme işlemleri
-•	Çizelgeleme
-•	Kapasite analizi
-•	İş Emri yönetimi
-•	Kalite Kontrol
-•	Maliyet yönetimi
-•	Üretim işlemleri
-•	Üretim projeleri
-•	Üretim akışları
-•	Tedarik Zinciri Yönetimi:
-•	Envanter yönetimi
-•	Sipariş girişi
-•	Satın alma
-•	Ürün yapılandırması
-•	Tedarik zinciri planlaması
-•	Tedarikçi çizelgeleri
-•	Mali Yönetim:
-•	Genel hesap defteri
-•	Nakit yönetimi
-•	Nakit çıkışları
-•	Nakit girişleri
-•	Durağan varlıklar
-•	Proje Yönetimi:
-•	Maliyet hesaplama
-•	Listeleme işlemleri
-•	Süre ve harcama analizleri
-•	Faaliyet yönetimi
-•	İnsan Kaynakları Yönetimi:
-•	İnsan kaynakları
-•	Maaş bordroları
-•	İşletme içi eğitim
-•	Çalışanların çalışma süresi ve devamlılığı
-•	Faydalar
-•	Müşteri İlişkileri Yönetimi:
-•	Satış ve pazarlama
-•	Komisyonlar
-•	Hizmetler
-•	Müşteri sözleşmeleri
-•	Yardım hattı desteği
-•	Müşteriler, tedarikçiler ve çalışanlar için kişisel ve genel kullanıcı ara yüzleri
+    **Üretim:**
+* Mühendislik işlemleri
+* Malzeme listeleme işlemleri
+* Çizelgeleme
+* Kapasite analizi
+* İş Emri yönetimi
+* Kalite Kontrol
+* Maliyet yönetimi
+* Üretim işlemleri
+* Üretim projeleri
+* Üretim akışları
+    **Tedarik Zinciri Yönetimi:**
+* Envanter yönetimi
+* Sipariş girişi
+* Satın alma
+* Ürün yapılandırması
+* Tedarik zinciri planlaması
+* Tedarikçi çizelgeleri
+    **Mali Yönetim:**
+* Genel hesap defteri
+* Nakit yönetimi
+* Nakit çıkışları
+* Nakit girişleri
+* Durağan varlıklar
+   **Proje Yönetimi:**
+* Maliyet hesaplama
+* Listeleme işlemleri
+* Süre ve harcama analizleri
+* Faaliyet yönetimi
+    **İnsan Kaynakları Yönetimi:**
+* İnsan kaynakları
+* Maaş bordroları
+* İşletme içi eğitim
+* Çalışanların çalışma süresi ve devamlılığı
+* Faydalar
+    **Müşteri İlişkileri Yönetimi:**
+* Satış ve pazarlama
+* Komisyonlar
+* Hizmetler
+* Müşteri sözleşmeleri
+* Yardım hattı desteği
+* Müşteriler, tedarikçiler ve çalışanlar için kişisel ve genel kullanıcı ara yüzleri
 
-ERP(KKP) Artıları:
-•	Tasarım mühendisliği (nasıl daha iyi ürün yapılabilir)
-•	Mevcut potansiyelden, en iyi potansiyele kadar sipariş analizi
-•	Faturalardan, nakit makbuzlarına kadar gelir döngüsü oluşturulması
-•	Satın alma, envanter yönetimi, maliyetleme arasında sistem oluşturulması
-•	Gelir, maliyet, kar konularında çeşitli seviyelerde muhasebe işlemlerinin yapılması
+**ERP(KKP) Artıları:**
+Tasarım mühendisliği (nasıl daha iyi ürün yapılabilir)
+Mevcut potansiyelden, en iyi potansiyele kadar sipariş analizi
+Faturalardan, nakit makbuzlarına kadar gelir döngüsü oluşturulması
+Satın alma, envanter yönetimi, maliyetleme arasında sistem oluşturulması
+Gelir, maliyet, kar konularında çeşitli seviyelerde muhasebe işlemlerinin yapılması
+
 ERP sistemleri sayesinde yukarıdaki gibi değişik konular, tek bir sistem altında toplanabilmektedir.
-•	Ölçeklenebilirlik: KKP çözümleri, kurumun büyümesine paralel olarak genişleyebilme özelliğine sahiptir.
-•	Fonksiyonalite: KKP çözümleri, uygun maliyetlerle farklı fonksiyonlara gerektiği zaman erişmeyi mümkün kılar. Bugün ihtiyaç duymadığınız bir özelliği yarın aktive ederek kullanmanız mümkün.
-•	Destek ve hizmet: KKP çözümlerinde destek ve hizmet son derece önemlidir. Entegre bir KKP ortamının destek ve hizmet işlemleri çok daha basit ve etkili biçimde gerçekleştirilebilir.
+Ölçeklenebilirlik: KKP çözümleri, kurumun büyümesine paralel olarak genişleyebilme özelliğine sahiptir.
+Fonksiyonalite: KKP çözümleri, uygun maliyetlerle farklı fonksiyonlara gerektiği zaman erişmeyi mümkün kılar. Bugün ihtiyaç duymadığınız bir özelliği yarın aktive ederek kullanmanız mümkün.
+Destek ve hizmet: KKP çözümlerinde destek ve hizmet son derece önemlidir. Entegre bir KKP ortamının destek ve hizmet işlemleri çok daha basit ve etkili biçimde gerçekleştirilebilir.
 
-ERP (KKP) Eksileri:
+**ERP (KKP) Eksileri:**
 Değişik sistemlere göre farklılıklar içerse de, KKP sistemlerindeki bazı sınırlamaları şöyle sayabiliriz;
 •	Başarı işgücünün niteliği ve tecrübesine bağlıdır. Buna sistemin doğru bir şekilde nasıl çalışabileceği üzerine verilen eğitimde dahildir. Birçok işletme maliyetlerini düşürmek için eğitim bütçelerinde kısıntılar yapmaktadır. Küçük özel işletmelerde genellikle KKP sistemleri, konu ile ilgili yeterli bilgisi olmayan kişiler tarafından kullanılmaktadır.
 •	Şirketler, kullanılan KKP sistemi ile ilgili yeterli eğitimi olmayan yeni bir yönetici işe alabilir. İşe alınan çalışan iş konusu ile mevcut KKP sistemi arasında bütünlük sağlayamayabilir.
