@@ -236,7 +236,7 @@ namespace Puzzle
 
             AddImagesToButtons(ReturnCroppedList(Resize(ToBeResize), 70, 70));
 
-            DialogResult result1 = MessageBox.Show("Congratulations! You Win! \n\n\tYour Score\n\tClick: " + click + "\n\tTime: " + label1.Text);
+            //DialogResult result1 = MessageBox.Show("Congratulations! You Win! \n\n\tYour Score\n\tClick: " + click + "\n\tTime: " + label1.Text);
 
 
             sayac = 0;
