@@ -1,16 +1,16 @@
-<?php
-/*
-*
-* Veritabanı bağlantısı için
-* gerekli bağlantı bilgilerinin
-* bulunduğu ayar dosyası.
-*
-*/
+_<?php_
+_/*_
+_*_
+_* Veritabanı bağlantısı için_
+_* gerekli bağlantı bilgilerinin_
+_* bulunduğu ayar dosyası._
+_*_
+_*/_
 
-define('MYSQL_HOST',	'localhost:8889');
-define('MYSQL_DB',		'eticaret');
-define('MYSQL_USER',	'root');
-define('MYSQL_PASS',	'root');
+_define('MYSQL_HOST',	'localhost:8889');_
+_define('MYSQL_DB',		'eticaret');_
+_define('MYSQL_USER',	'root');_
+_define('MYSQL_PASS',	'root');_
 
-include 'db.php';
-?>
+_include 'db.php';_
+_?>_
